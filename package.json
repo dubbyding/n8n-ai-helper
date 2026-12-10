@@ -1,0 +1,23 @@
+{
+  "name": "n8n-agentic-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Agentic n8n automation workspace with secret-safe .env handling and n8n-mcp",
+  "scripts": {
+    "n8n:start": "docker compose up -d",
+    "n8n:stop": "docker compose down",
+    "n8n:logs": "docker compose logs -f n8n",
+    "n8n:health": "node scripts/n8n.mjs health",
+    "n8n:list": "node scripts/n8n.mjs list",
+    "n8n:pull": "node scripts/n8n.mjs pull",
+    "n8n:push": "node scripts/n8n.mjs push",
+    "n8n:activate": "node scripts/n8n.mjs activate",
+    "n8n:deactivate": "node scripts/n8n.mjs deactivate",
+    "n8n:executions": "node scripts/n8n.mjs executions",
+    "n8n:webhook": "node scripts/n8n.mjs webhook"
+  },
+  "dependencies": {
+    "n8n-mcp": "^2.104.0"
+  }
+}

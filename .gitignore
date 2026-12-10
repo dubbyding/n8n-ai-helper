@@ -1,0 +1,40 @@
+# Secrets (NEVER commit or let agents read)
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Local n8n Docker persistent data
+n8n-data/
+
+# Logs & OS files
+*.log
+.DS_Store
+.mcp.json
+
+# Agent/tool local state
+.claude/
+.opencode/node_modules/
+
+# ---------------------------------------------------------------
+# Project-specific output (keeps this repo a reusable template)
+# Anything a workflow build/sync creates for a specific n8n project
+# stays local and is never committed.
+# ---------------------------------------------------------------
+# Build/session summaries written per project
+SUMMARY.md
+HANDOFF.md
+
+# Project data files (FAQ sheets, rosters, exports)
+*.xlsx
+*.xls
+*.csv
+
+# Workflow JSONs, pulled copies (<slug>--<id>.json) and the
+# local->remote ID manifest are instance-specific.
+# Only the starter workflow and README ship with the template.
+workflows/*
+!workflows/README.md
+!workflows/agentic-assistant.json
