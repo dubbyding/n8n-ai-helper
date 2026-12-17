@@ -38,3 +38,6 @@ HANDOFF.md
 workflows/*
 !workflows/README.md
 !workflows/agentic-assistant.json
+
+# Project-specific generators/tests (per-client, never part of the template)
+projects/
